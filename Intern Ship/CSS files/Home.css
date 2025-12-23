@@ -1,0 +1,638 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playwrite+US+Trad+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Share+Tech&display=swap');
+
+
+body {
+    background-color: rgb(232, 248, 232);
+}
+
+
+/* main body elements styling */
+
+/* hero section styling */
+.HeroSection {
+    display: grid;
+    grid-template-columns: 1fr 2.8fr 1fr;
+    gap: 1rem;
+    margin: 2rem 6.3rem;
+    padding: 1rem;
+    background-color: white;
+    border: 0.5px solid rgb(196, 195, 195);
+    border-radius: 5px;
+}
+
+.HeroSection .ProductCatagory {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.HeroSection .ProductCatagory a {
+    text-decoration: none;
+    color: grey;
+    font-size: 18px;
+    padding: 10px;
+}
+
+/* for selected effect : fix it later */
+.HeroSection .ProductCatagory a:hover {
+    background-color: #91b0f3;
+    color: black;
+    border-radius: 5px;
+}
+
+.HeroSection .Trending {
+    background: url('../Pictures,Assests/Hero Section banner.png');
+    background-size: cover;
+    background-position: right;
+    padding: 2rem;
+    border-radius: 6px;
+}
+
+.HeroSection .Trending .text {
+    font-size: 30px;
+}
+
+.HeroSection .Trending .item {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.HeroSection .Trending  button {
+    border: none;
+    border-radius: 5px;
+    padding: 12px 15px;
+    font-size: 20px;
+    margin-top: 18px;
+    background-color: white;
+
+}
+
+.HeroSection .UserLoginOffers {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.HeroSection .UserLoginOffers .UserButton {
+    background-color: #c6e0fd;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.HeroSection .UserLoginOffers .UserButton .user {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.HeroSection .UserLoginOffers .UserButton .user p {
+    color: black;
+    padding-left: 8px;
+    font-size: 18px;
+
+}
+
+.HeroSection .UserLoginOffers .UserButton a .join {
+    background-color: #0067FF;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    width: 100%;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.HeroSection .UserLoginOffers .UserButton a .login {
+    color: #0067FF;
+    background-color: white;
+    border: none;
+    border-radius: 6px;
+    width: 100%;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.HeroSection .UserLoginOffers .offer1 {
+    background-color: #F38332;
+    color: white;
+    border-radius: 6px;
+    padding: 15px;
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+}
+
+.HeroSection .UserLoginOffers .offer2 {
+    background-color: #55BDC3;
+    color: white;
+    border-radius: 6px;
+    padding: 15px;
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+}
+
+/*                      styling of Discount offer section                       */
+.DiscountOffers {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr 1fr;
+    margin: 2rem 6.3rem;
+    padding: 1rem;
+    background-color: white;
+    border: 0.5px solid rgb(196, 195, 195);
+    border-radius: 5px;
+
+}
+
+.DiscountOffers .Timer {
+    border-right: 0.5px solid rgb(196, 195, 195);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.DiscountOffers .Timer .text p:nth-child(1) {
+    font-weight: bold;
+    font-size: 20px;
+
+}
+
+.DiscountOffers .Timer .text p:nth-child(2) {
+    font-size: 18px;
+    color: rgb(121, 120, 120);
+
+}
+
+.DiscountOffers .Timer .Time {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.DiscountOffers .Timer .Time {
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-around; */
+
+}
+
+.DiscountOffers .Timer .Time div {
+    background-color: rgb(65, 64, 64);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    padding: 0.6rem;
+
+
+}
+
+
+.DiscountOffers .Timer .Time div p:nth-child(1) {
+    font-weight: 600;
+    font-size: 17px;
+    letter-spacing: 1px;
+
+}
+
+.DiscountOffers .Timer .Time div p:nth-child(2) {
+    font-size: 12px;
+    color: rgb(202, 202, 202);
+
+}
+
+.DiscountOffers .Offer {
+    border-right: 0.5px solid rgb(196, 195, 195);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.DiscountOffers .Offer:nth-child(6) {
+    border: none;
+}
+
+.DiscountOffers .Offer img {
+    height: 125px;
+    width: 125px;
+    object-fit: contain
+}
+
+.DiscountOffers .Offer .name_Disc {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+}
+
+.DiscountOffers .Offer .name_Disc .name {
+    font-size: 16px;
+    font-weight: 500;
+
+}
+
+.DiscountOffers .Offer .name_Disc .Disc {
+    background-color: #FFE3E3;
+    color: #EB001B;
+    padding: 3px 13px 4px 13px;
+    border-radius: 29px;
+    font-size: 14px;
+    font-weight: 600;
+
+}
+
+/* Styling of home decore and electrnics/gadgets sectoion */
+
+.home_decore,
+.electrnic_gadgets {
+    margin: 2rem 6.3rem;
+    background-color: white;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    border: 0.5px solid rgb(196, 195, 195);
+    border-radius: 6px;
+}
+
+.home_decore .intro{
+    background: linear-gradient(rgba(255,232,186,0.7),rgba(255,232,186,0.6)), url('../Pictures,Assests/home\ decore\ bg.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.electrnic_gadgets .intro{
+    background: linear-gradient(rgba(255, 255, 255, 0.3),rgba(255, 255, 255, 0.3)), url('../Pictures,Assests/electronic\ bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+
+.home_decore .intro,
+.electrnic_gadgets .intro{
+    padding: 1.5rem 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    box-sizing: border-box;
+
+}
+
+.home_decore .intro h6,
+.electrnic_gadgets .intro h6{
+    font-size: 1.4rem;
+    font-weight: 600;
+
+}
+
+.home_decore .intro a button,
+.electrnic_gadgets .intro a button{
+    background: white;
+    border: none;
+    font-size: 1.2rem;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+
+}
+
+
+.home_decore .products,
+.electrnic_gadgets .products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+}
+
+.home_decore .products .product,
+.electrnic_gadgets .products .product {
+    display: grid;
+    grid-template-columns: 1fr 0.5fr;
+    border: 0.5px solid rgb(196, 195, 195);
+    border-right: none;
+    border-bottom: none;
+    padding: 1.5rem 0.5rem 0.5rem 0.5rem;
+}
+
+.home_decore .products .product:nth-child(-n+4),
+.electrnic_gadgets .products .product:nth-child(-n+4){
+    border-top: none;
+}
+
+.home_decore .products .product .name_price,
+.electrnic_gadgets .products .product .name_price {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.home_decore .products .product .name_price p,
+.electrnic_gadgets .products .product .name_price p {
+    color: black;
+    font-size: 18px;
+    /* font-weight: bold; */
+}
+
+.home_decore .products .product .name_price .price p,
+.electrnic_gadgets .products .product .name_price .price p {
+    color: grey;
+    font-size: 16px;
+}
+
+.home_decore .products .image,
+.electrnic_gadgets .products .image {
+    display: flex;
+    justify-content: flex-end;
+    justify-content: flex-end;
+    margin-top: 2rem;
+}
+
+.home_decore .products .image img,
+.electrnic_gadgets .products .image img {
+    object-fit: contain;
+    height: 70px;
+    width: 70px;
+}
+
+/* Buyer Request Section Styling */
+.BuyerRequest{
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    margin: 2rem 6.3rem;
+    background: linear-gradient(rgba(44, 124, 241, 1),rgba(0, 209, 255, 0.5)),url('../Pictures,Assests/BuyerRequest\ Section\ bg.png');
+    border-radius: 6px;
+    background-size: cover;
+}
+
+.BuyerRequest .InfoText{
+    margin: 3rem 2.5rem;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.BuyerRequest .InfoText .heading{
+    font-size: 2.3rem;
+    font-weight: 600;   
+}
+
+.BuyerRequest .InfoText .paragraph{
+    font-size: 1rem;    
+}
+
+.BuyerRequest form{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 60%;
+    background: white;
+    justify-self: end;
+    margin: 3rem 2.5rem;
+    padding: 1rem;
+    border-radius: 6px;
+}
+
+.BuyerRequest form h4{
+    font-size: 1.4rem;
+}
+
+.BuyerRequest form input{
+    font-size: 1.2rem;
+    padding: 0.4rem 0.5rem;
+    border-radius: 4px;
+    border: 1px solid grey;
+}
+
+.BuyerRequest form input::placeholder{
+    font-size: 1.2rem;
+    color: black;
+}
+
+.BuyerRequest form textarea{
+    height: 5rem;
+    font-size: 1.2rem;
+    padding: 0.4rem 0.5rem;
+    border-radius: 4px;
+    border: 1px solid grey;
+}
+
+.BuyerRequest form .QunatityType{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.BuyerRequest form .QunatityType input{
+    font-size: 1.4rem;
+}
+
+.BuyerRequest form select{
+    border: 1px solid grey;
+    font-size: 1.3rem;
+    border-radius: 4px;
+    height: 2.3rem;
+    padding: 0.1rem 2rem 0.3rem 0.3rem;
+}
+
+.BuyerRequest form button{
+    width: fit-content;
+    background:linear-gradient(rgba(18, 127, 255, 0.9),rgba(0, 103, 255, 1));
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 4px;
+    color: white;
+    font-size: 1.1rem;
+}
+
+/* Recommended items section styling */
+.RecommendedItems{
+    margin: 2rem 6.3rem;
+    box-sizing: border-box;
+}
+
+.RecommendedItems h2{
+    margin: 1rem 0 2rem 0;
+}
+
+.RecommendedItems .items{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 1.5rem;
+}
+
+.RecommendedItems .items .item{
+    background: white;
+    border: 1px solid rgb(201, 199, 199);
+    border-radius: 6px;
+    padding: 1.5rem 1.5rem 1rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.RecommendedItems .items .item .image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.RecommendedItems .items .item .image img{
+    height: 200px;
+    width: 200px;
+    object-fit: contain;
+}
+
+.RecommendedItems .items .item .info{
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.RecommendedItems .items .item .info .price{
+    color: rgb(34, 34, 34);
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.RecommendedItems .items .item .info .description{
+    color: rgb(136, 136, 136);
+    font-size: 1.1rem;
+}
+
+/* Styling of Section containing service cards */
+
+.Extra_Services{
+    margin: 2rem 6.3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.Extra_Services .ServiceCards{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 1rem;
+}
+
+.Extra_Services .ServiceCards .Card{
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border: 1px solid rgb(201, 199, 199);
+    border-radius: 6px;
+    /* gap: 1rem; */
+}
+
+.Extra_Services .ServiceCards .Card .service1{
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('../Pictures,Assests/Service1\ bg.png');
+    background-position: right 0% bottom 38%;
+}
+
+.Extra_Services .ServiceCards .Card .service2{
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('../Pictures,Assests/Service2\ bg.png');
+    background-position: right 0% bottom 38%;
+}
+
+.Extra_Services .ServiceCards .Card .service3{
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('../Pictures,Assests/Service3\ bg.png');
+    background-position: right 0% bottom 38%;
+}
+
+.Extra_Services .ServiceCards .Card .service4{
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('../Pictures,Assests/Service4\ bg.png');
+    background-position: right 0% bottom 38%;
+}
+
+.Extra_Services .ServiceCards .Card .icon{
+    height: 120px;
+    background-size: cover;
+    border-radius: 6px 6px 0 0;
+    background-color: white;
+    padding: 1rem;
+}
+
+.Extra_Services .ServiceCards .Card .icon .icon-bg{
+    position: relative;
+    top: 88%;
+    left: 77%;
+    background-color: white;
+    width: fit-content;
+    border-radius: 50%;
+    padding: 0.15rem;
+
+}
+
+.Extra_Services .ServiceCards .Card .icon .icon-bg i{
+    background-color: rgba(209, 231, 255, 1);
+    border-radius: 50%;
+    padding: 1.2rem;
+    font-size: 1.2rem;
+}
+
+
+.Extra_Services .ServiceCards .Card .Description{
+    padding: 1.5rem 7rem 1rem 1rem ;
+    
+}
+
+.Extra_Services .ServiceCards .Card .Description p{
+    font-weight: 600;
+    font-size: 1.1rem;  
+}
+
+/* styling of supplier section */
+.suppliers{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin: 2rem 6.3rem;
+}
+
+.suppliers .regions{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 1rem;
+}
+
+.suppliers .regions a{
+    text-decoration: none;
+}
+
+.suppliers .regions a .region{
+    display: flex;
+    flex-direction: row;
+}
+
+.suppliers .regions a .region .flag{
+    display: flex;
+    align-items: center;
+    margin-right: 0.2rem;
+
+}
+
+.suppliers .regions a .region .flag img{
+    object-fit: contain;
+    height: 1.5rem;
+    width: 3rem;
+}
+
+.suppliers .regions a .region .text .country{
+    color: rgba(28, 28, 28, 1);
+    font-size: 18px;
+    font-weight: 400
+}
+
+.suppliers .regions a .region .text .website{
+    font-size: 16px;
+    color: rgb(94, 101, 112);
+}

@@ -1,0 +1,503 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playwrite+US+Trad+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Share+Tech&display=swap');
+
+body {
+    background-color: rgb(232, 248, 232);
+}
+
+.Navigation {
+    display: flex;
+    flex-direction: row;
+    margin: 1.5rem 6.3rem;
+    gap: 0.5rem;
+}
+
+.Navigation #cart {
+    font-size: 18px;
+    color: grey;
+}
+
+main {
+    margin: 0 6.3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+#product_in_detail {
+    display: grid;
+    grid-template-columns: 1.3fr 3fr 1fr;
+    gap: 0.8rem;
+    padding: 1rem 0.8rem 2rem;
+    background: white;
+    border: 1px solid rgb(209, 203, 203);
+    border-radius: 6px;
+}
+
+.pictures {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+
+}
+
+.fullpic {
+    border: 1px solid rgb(209, 203, 203);
+    border-radius: 6px;
+    padding: 0.1rem;
+
+}
+
+.fullpic img {
+    height: 100%;
+    width: 100%;
+
+}
+
+.more_images {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.more_images .imagebox {
+    height: 2.5rem;
+    width: 2.5rem;
+    border: 1px solid rgb(209, 203, 203);
+    border-radius: 6px;
+    padding: 0.1rem;
+}
+
+.more_images .imagebox img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.neckview {
+    /*..*/
+    object-fit: cover;
+    object-position: top;
+}
+
+.other_detail {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.other_detail p {
+    color: rgba(0, 181, 23, 1);
+    font-size: 1.1rem;
+
+}
+
+.other_detail p i {
+    color: rgba(0, 181, 23, 1);
+    font-size: 1.1rem;
+}
+
+.rating_review {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.rating {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.fill,
+.number_rate {
+    color: rgba(255, 144, 23, 1);
+    font-size: 1.3rem;
+}
+
+.unfill {
+    color: rgba(189, 196, 205, 1);
+    font-size: 1.3rem;
+}
+
+.comments,
+.order {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+
+}
+
+.comments i:nth-child(1),
+.order i:nth-child(1) {
+    color: grey;
+    font-size: 0.5rem;
+}
+
+.comments i:nth-child(2),
+.order i:nth-child(2) {
+    color: grey;
+    font-size: 1.2rem;
+}
+
+.comments span,
+.order span {
+    color: grey;
+    font-size: 1.2rem;
+}
+
+.price_per_piece {
+    background: rgba(255, 240, 223, 1);
+    display: flex;
+    flex-direction: row;
+    padding: 1rem;
+    gap: 5rem;
+    border-radius: 6px;
+}
+
+.price_per_piece div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    border-left: 1px solid grey;
+    padding-left: 0.5rem;
+}
+
+.price_per_piece div:nth-child(1){
+    border-left: none;
+    padding-left: 0;
+}
+
+.price_per_piece div .price {
+    color: black;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.price_per_piece div .red {
+    color: rgba(250, 52, 52, 1);
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.price_per_piece div .peces {
+    color: rgba(96, 96, 96, 1);
+    font-size: 1.2rem;
+}
+
+#table1 tr td{
+    padding: 0.4rem 0;
+}
+
+#table1 tr td:nth-child(odd){
+    color: rgba(139, 150, 165, 1);
+    font-size: 1.2rem;
+}
+
+#table1 tr td:nth-child(even){
+    color: rgba(80, 80, 80, 1);
+    font-size: 1.2rem;
+}
+
+#table1 .break td{
+    border-bottom: 1px solid rgb(185, 180, 180);
+    border-collapse: collapse;
+}
+
+.third_div{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+}
+
+.supplier_detail{
+    border: 1px solid rgb(206, 200, 200);
+    padding: 0 0.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border-radius: 6px;
+
+}
+
+.supplier{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 0;
+}
+
+.supplier .image{
+    height: 3rem;
+    width: 3rem;
+    
+}
+
+.supplier .image img{
+    height: 100%;
+    width: 100%;
+
+}
+
+.supplier_location table tr td:nth-child(1){
+    padding: 0.6rem 0;
+    font-size: 1.5rem;
+    padding-right: 0.8rem;
+
+}
+
+.supplier_location table tr td:nth-child(2){
+    font-size: 1.1rem;
+    padding-right: 0.8rem;
+
+}
+
+#inquiry{
+    background: linear-gradient(rgba(18, 127, 255, 1),rgba(0, 103, 255, 1));
+    border: none;
+    color: white;
+    border-radius: 6px;
+    padding: 0.8rem 0;
+    font-size: 1.1rem;
+}
+
+#profile_visit{
+    background: white;
+    border: 1px solid rgb(190, 183, 183);
+    color: rgba(13, 110, 253, 1);
+    border-radius: 6px;
+    padding: 0.8rem 0;
+    font-size: 1.1rem;
+}
+
+.add{
+    display: flex;
+    justify-content: center;
+
+}
+
+.add button{
+    background: none;
+    border: none;
+    color: rgba(13, 110, 253, 1);
+    font-size: 1.1rem;
+}
+
+#product_in_detail2{
+    display: grid;
+    grid-template-columns: 1fr 0.3fr;
+    gap: 1.5rem;
+}
+
+.drsa{
+    background: white;
+    border: 1px solid rgb(194, 191, 191);
+    border-radius: 6px;
+}
+
+.drsa nav{
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    padding: 1rem;
+    border-bottom: 1px solid rgb(194, 191, 191);
+}
+
+.drsa nav a{
+    color: rgba(139, 150, 165, 1);
+    text-decoration: none;
+    font-size: 1.1rem;
+    
+}
+
+.drsa_detail{
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.drsa_detail .para p{
+    color: rgba(80, 80, 80, 1);
+    font-size: 1rem;
+}
+
+#table2,#table2 tr td{
+    border: 1px solid rgb(170, 167, 167);
+    border-collapse: collapse;   
+}
+
+#table2{
+    width: 60%;
+}
+
+#table2 tr td{
+    padding: 0.5rem;     
+}
+
+#table2 tr td:nth-child(odd){
+    background: rgba(239, 242, 244, 1);     
+}
+
+#feature{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    color: rgba(80, 80, 80, 1);
+}
+
+#feature p{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+    color: rgba(80, 80, 80, 1);
+}
+
+#feature i{
+    font-size: 1.1rem;
+    color: rgba(80, 80, 80, 1);
+}
+
+.maylike{
+    background: white;
+    border: 1px solid rgb(194, 191, 191);
+    border-radius: 6px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.maylike .product{
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+}
+
+.maylike .product .image{
+    height: 4rem;
+    width: 7rem;
+    border: 1px solid rgb(194, 191, 191);
+    border-radius: 6px;
+    padding: 0.5rem;
+    
+}
+
+.maylike .product .image img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    
+}
+
+.maylike .product .price_name {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    
+    
+}
+
+.maylike .product .price_name .name{
+    font-size: 1.2rem;  
+}
+
+.maylike .product .price_name .price{
+    font-size: 1.2rem; 
+    color: rgb(165, 163, 163); 
+}
+
+#related{
+    background: white;
+    border: 1px solid rgb(194, 191, 191);
+    border-radius: 6px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#related .products{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    gap: 1rem;
+    
+}
+
+#related .products .product{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+
+}
+
+#related .products .product .image{
+    height: 10rem;
+    width: 10rem;
+    background: rgba(238, 238, 238, 1);
+    padding: 1rem;
+    border-radius: 6px;
+
+}
+
+#related .products .product .image img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+
+}
+
+#related .products .product .name{
+    font-size: 1.3rem;
+    color: rgb(77, 75, 75);
+}
+
+#related .products .product .price{
+    font-size: 1.3rem;
+    color: grey;
+}
+
+#advertisement{
+    background: linear-gradient(rgba(35, 124, 255, 1),rgba(0, 90, 222, 1));
+    border-radius: 6px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    margin-bottom: 3rem;
+}
+
+#advertisement div{
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+#advertisement div p:nth-child(1){
+    color: white;
+    font-size: 2rem;
+
+}
+
+#advertisement div p:nth-child(2){
+    color: rgb(224, 221, 221);
+    font-size: 1.3rem;
+
+}
+
+#advertisement button{
+    color: white;
+    background: rgba(255, 144, 23, 1);
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 6px;
+    padding: 0.7rem 1.3rem;
+
+}

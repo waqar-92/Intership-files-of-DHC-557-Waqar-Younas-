@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+
+     <!-- Linking css file for styling of home body elements -->
+    <link rel="stylesheet" href="../CSS files/cart.css">
+
+    <!-- Link of css file styling header, footer and news Letter section  -->
+    <link rel="stylesheet" href="../CSS files/header_Footer_NewsLetter.css">
+
+    <!-- Linking boxIcon css file to use icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- Linking fontAwesome css file to use icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="Primar_Header">
+            <div class="logo">
+                <i class='bx bx-shopping-bag'></i>
+                <p>Brand</p>
+            </div>
+            
+            <nav>
+                <a class="Profile">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Profile</span>
+                </a>
+                <a class="Message">
+                    <i class="fas fa-message"></i>
+                    <span>Message</span>
+                </a>
+                <a class="Order">
+                    <i class="fas fa-box-open"></i>
+                    <span>Order</span>
+                </a>
+                <a class="My_Cart">
+                    <i class="fa fa-shopping-cart"></i>
+                    <span>My Cart</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1 id="cart_num">My Cart (3)</h1>
+
+        <section id="items_payment">
+            <div class="items">
+                <div class="item">
+                    <div class="item_detail">
+                        <div class="image">
+                            <img src="../Pictures,Assests/T-shirt.png" alt="">
+
+                        </div>
+                        <div class="detail">
+                            <p class="name">T-shirts with multiple colors, for men and lady</p>
+                            <p class="etc">Size: medium, Color: blue,  Material: Plastic</p>
+                            <p class="etc">Seller: Artel Market</p>
+
+                            <div class="button">
+                                <button class="remove">Remove</button>
+                                <button class="save">Save for later</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="price_qty">
+                        <p>$78.99</p>
+                        <select name="" id="">
+                            <option value="">Qty: 9</option>
+                            <option value="">Qty: 10</option>
+                            <option value="">Qty: 111114</option>
+                        </select>
+                    </div>
+                </div>
+                <hr>
+                <div class="item">
+                    <div class="item_detail">
+                        <div class="image">
+                            <img src="../Pictures,Assests/jeans bag blue.png" alt="">
+
+                        </div>
+                        <div class="detail">
+                            <p class="name">T-shirts with multiple colors, for men and lady</p>
+                            <p class="etc">Size: medium, Color: blue,  Material: Plastic</p>
+                            <p class="etc">Seller: Artel Market</p>
+
+                            <div class="button">
+                                <button class="remove">Remove</button>
+                                <button class="save">Save for later</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="price_qty">
+                        <p>$78.99</p>
+                        <select name="" id="">
+                            <option value="">Qty: 9</option>
+                            <option value="">Qty: 10</option>
+                            <option value="">Qty: 111114</option>
+                        </select>
+                    </div>
+                </div>
+                <hr>
+                <div class="item">
+                    <div class="item_detail">
+                        <div class="image">
+                            <img src="../Pictures,Assests/lamp.png" alt="">
+
+                        </div>
+                        <div class="detail">
+                            <p class="name">T-shirts with multiple colors, for men and lady</p>
+                            <p class="etc">Size: medium, Color: blue,  Material: Plastic</p>
+                            <p class="etc">Seller: Artel Market</p>
+
+                            <div class="button">
+                                <button class="remove">Remove</button>
+                                <button class="save">Save for later</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="price_qty">
+                        <p>$78.99</p>
+                        <select name="" id="">
+                            <option value="">Qty: 9</option>
+                            <option value="">Qty: 10</option>
+                            <option value="">Qty: 111114</option>
+                        </select>
+                    </div>
+                </div>
+                <hr>
+
+                <div class="back_remove">
+                    <button id="back"><i class='bx bx-left-arrow-alt'></i><span>Back to shop</span></button>
+                    <button id="rm">Remove all</button>
+                </div>
+
+            </div>
+
+            <div class="payment">
+                <div id="coupon">
+                    <p>Have a coupon?</p>
+                    <form action="">
+                        <input type="text" placeholder="Add coupon">
+                        <button>Apply</button>
+                    </form>
+                </div>
+
+                <div class="bill">
+                    <div class="calculation">
+                        <p><span>Subtotal:</span><span>$1403.97</span></p>
+                        <p><span>Discount:</span><span id="dis">- $60.00</span></p>
+                        <p><span>Tax:</span><span id="tax">+ $14.00</span></p>
+                    </div>
+
+                    <hr>
+
+                    <p id="total"><span id="tot">Total:</span><span id="amt">$1357.97</span></p>
+
+                    <button>Checkout</button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="special">
+            <div>
+                <div class="logo">
+                    <i class='bx bxs-lock'></i>
+                </div>
+                <div class="para">
+                    <p>Secure payment</p>
+                    <p>Have you ever finally just</p>
+                </div>
+            </div>
+            <div>
+                <div class="logo">
+                    <i class='bx bxs-message-detail'></i>
+                </div>
+                <div class="para">
+                    <p>Customer support</p>
+                    <p>Have you ever finally just </p>
+                </div>
+            </div>
+            <div>
+                <div class="logo">
+                    <i class='bx bxs-truck'></i>
+                </div>
+                <div class="para">
+                    <p>Free delivery</p>
+                    <p>Have you ever finally just</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+     <!-- Footer -->
+    <footer>
+        <div id="footer1">
+            <div class="logo_social">
+                <div class="logo">
+                    <i class='bx bx-shopping-bag'></i>
+                    <p>Brand</p>
+                </div>
+
+                <p class="line">Best information about the company gives here</p>
+
+                <div class="social">
+                    <a href="#">
+                        <i class='bx bxl-facebook'></i>
+                    </a>
+                    <a href="#">
+                        <i class='bx bxl-twitter'></i>
+                    </a>
+                    <a href="#">
+                        <i class='bx bxl-linkedin'></i>
+                    </a>
+                    <a href="#">
+                        <i class='bx bxl-instagram'></i>
+                    </a>
+                    <a href="#">
+                        <i class='bx bxl-youtube'></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="About">
+                <h4>About</h4>
+                <div class="AboutLink">
+                    <a href="#">About Us</a>
+                    <a href="#">Find store</a>
+                    <a href="#">Catagories</a>
+                    <a href="#">Blogs</a>
+                </div>
+            </div>
+
+            <div class="Partnership">
+                <h4>Partnership</h4>
+                <div class="PartnershipLink">
+                    <a href="#">About Us</a>
+                    <a href="#">Find store</a>
+                    <a href="#">Catagories</a>
+                    <a href="#">Blogs</a>
+                </div>
+            </div>
+
+            <div class="Information">
+                <h4>Information</h4>
+                <div class="InformationLink">
+                    <a href="#">Help center</a>
+                    <a href="#">Money refund</a>
+                    <a href="#">Shipping</a>
+                    <a href="#">Contact us</a>
+                </div>
+            </div>
+
+            <div class="For_users">
+                <h4>For users</h4>
+                <div class="For_usersLink">
+                    <a href="#">Login</a>
+                    <a href="#">Register</a>
+                    <a href="#">Settings</a>
+                    <a href="#">My Orders</a>
+                </div>
+            </div>
+
+            <div class="AppLink">
+                <h4>Get app</h4>
+                <div class="AppStores">
+                    <div class="AppleStore">
+                        <div class="logo">
+                            <i class='bx bxl-apple'></i>
+                        </div>
+                        <div class="name">
+                            <span>Download on the</span>
+                            <span>Apple Store</span>
+                        </div>
+                    </div>
+
+                    <div class="PlayStore">
+                        <div class="logo">
+                            <i class='bx bxl-play-store'></i>
+                        </div>
+                        <div class="name">
+                            <span>GET IT ON</span>
+                            <span>Google Play</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="footer2">
+            <div class="c">
+                <p>&copy; 2023 Ecommerce</p>
+            </div>
+            <div class="lang">
+                <select name="" id="">
+                    <option value="">English</option>
+                    <option value="">Urdu</option>
+                    <option value="">Persian</option>
+                </select>
+            </div>
+        </div>
+
+    </footer>
+    
+</body>
+</html>
